@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <title>Mini student portal</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to the Mini Student Portal</h1>
+        <nav>
+            <a href="#profile-card">Profile Card</a> |
+            <a href="#marks-average">Marks Average</a> |
+            <a href="#budget-calculator">Budget Calculator</a> |
+            <a href="#quick-converters">Quick Converters</a>
+        </nav>
+    </header>
+
+    <main id="main">
+            <h1>Mini Student Portal</h1>
+
+            <!-- Profile Card Section -->
+            <section id="profile-card">
+                <h2>Profile Card</h2>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <br>
+                <label for="course">Course:</label>
+                <input type="text" id="course" placeholder="Enter your course">
+                <br>
+                <label for="active-status">Active Status (true/false):</label>
+                <input type="text" id="active-status" placeholder="Enter true or false">
+                <br>
+                <label for="upload-img">Upload Image:</label>
+                <input type="file" id="upload-img" accept="image/*">
+                <button onclick="displayProfile()">Generate Profile Card</button>
+                <div id="profile-output"></div>
+            </section>
+
+            <!-- Marks Average Section -->
+            <section id="marks-average">
+                <h2>Marks Average</h2>
+                <label for="marks">Enter your marks (comma-separated):</label>
+                <input type="text" id="marks" placeholder="e.g., 85,90,78">
+                <br>
+                <button onclick="calculateAverage()">Calculate Average</button>
+                <div id="marks-output"></div>
+            </section>
+
+            <!-- Budget Calculator Section -->
+            <section id="budget-calculator">
+                <h2>Budget Calculator</h2>
+                <label for="income">Weekly Income:</label>
+                <input type="text" id="income" placeholder="Enter your income">
+                <br>
+                <label for="expenses">Weekly Expenses:</label>
+                <input type="text" id="expenses" placeholder="Enter your expenses">
+                <br>
+                <button onclick="calculateBudget()">Calculate Budget</button>
+                <div id="budget-output"></div>
+            </section>
+
+            <!-- Quick Converters Section -->
+            <section id="quick-converters">
+                <h2>Quick Converters</h2>
+                <label for="celsius">Temperature in °C:</label>
+                <input type="text" id="celsius" placeholder="Enter temperature in Celsius">
+                <br>
+                <button onclick="convertTemperature()">Convert to °F</button>
+                <div id="temperature-output"></div>
+            </section>
+
+            <!--Boolean converter section-->
+            <section id="boolean-converter">
+                <h2>Boolean Converter</h2>
+                <label for="boolean-string">Enter "true" or "false":</label>
+                <input type="text" id="boolean-string" placeholder='e.g., "true" or "false"'>
+                <br>
+                <button onclick="convertBoolean()">Convert to Boolean</button>
+                <div id="boolean-output"></div>
+            </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,89 @@
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+section {
+    margin-bottom: 40px;
+}
+h2 {
+    color: #333;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 10px;
+}
+main h1 {
+    text-align: center;
+    color: #4CAF50;
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #45a049;
+}
+input, select {
+    padding: 8px;
+    margin: 5px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+#profile-card {
+    text-align: center;
+}
+#profile-card img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+#profile-card h3 {
+    margin: 10px 0 5px 0;
+}
+#profile-card p {
+    color: #666;
+    margin: 5px 0;
+}
+#marks-average, #budget-calculator, #quick-converters {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+}
+#marks-average input, #budget-calculator input, #quick-converters input {
+    width: calc(100% - 22px);
+}
+#marks-average button, #budget-calculator button, #quick-converters button {
+    width: 100%;
+    margin-top: 10px;
+}
+#marks-output, #budget-output, #length-output, #temperature-output {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+#length-output, #temperature-output {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
